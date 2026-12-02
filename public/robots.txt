@@ -1,0 +1,7 @@
+# Technique Printing LLC - https://technique-printing-llc.vercel.app
+User-agent: *
+Allow: /
+# WhatsApp pre-filled links are not pages
+Disallow: /*?text=
+
+Sitemap: https://technique-printing-llc.vercel.app/sitemap.xml
