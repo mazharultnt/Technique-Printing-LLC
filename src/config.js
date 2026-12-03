@@ -10,7 +10,7 @@ export const BUSINESS = {
   //   Use ONE of them: if you use GTM, add GA4 inside GTM (using both counts every visit twice).
   //   searchConsoleToken: the content="..." value of the "HTML tag" verification method in Google Search Console.
   //   bingToken: the same for Bing Webmaster Tools.
-  analytics: { gtmId: "", ga4Id: "", searchConsoleToken: "ob_9I-lWW3DlnfzA6gE8VS_TIvBPTSFRC5a_RB2_630", bingToken: "" },
+  analytics: { gtmId: "", ga4Id: "", searchConsoleToken: "ob_9I-lWW3DlnfzA6gE8VS_TIvBPTSfRC5a_RB2_630", bingToken: "" },
   // Website address. When you buy a domain, run:  npm run set-domain https://yourdomain.com
   siteUrl: "https://technique-printing-llc.vercel.app",
   addressLine: "Shop No: WKB-13 / WKB-09, Inside Dragon Mart 1, International City, Dubai, UAE",
